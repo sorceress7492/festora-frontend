@@ -1,5 +1,7 @@
 import { Box } from "@mui/material";
-import { PiStarFourFill } from "react-icons/pi";
+import { MdEvent } from "react-icons/md";
+import { FaTicketAlt } from "react-icons/fa";
+import { IoMusicalNotes } from "react-icons/io5";
 
 export default function HeroVisual() {
   return (
@@ -30,7 +32,6 @@ export default function HeroVisual() {
           },
         }}
       >
-        {/* BIG BLOB */}
         <Box
           component="svg"
           viewBox="0 0 200 200"
@@ -49,7 +50,6 @@ export default function HeroVisual() {
           />
         </Box>
 
-        {/* SECOND BLOB */}
         <Box
           component="svg"
           viewBox="0 0 200 200"
@@ -68,7 +68,6 @@ export default function HeroVisual() {
           />
         </Box>
 
-        {/* MAIN IMAGE */}
         <img
           src="/banner-img.png"
           alt="Event"
@@ -81,7 +80,6 @@ export default function HeroVisual() {
           }}
         />
 
-        {/* SECOND IMAGE */}
         <img
           src="/banner-img-2.png"
           alt="Speaker"
@@ -94,54 +92,87 @@ export default function HeroVisual() {
           }}
         />
 
-        {/* STAR */}
         <Box
           sx={{
             position: "absolute",
-            top: "10%",
-            left: "10%",
-            color: "#FFD54F",
+            top: "5%",
+            right: "5%",
+            color: "#FFEB3B",
+            filter:
+              "drop-shadow(0 0 5px #FFEB3B) drop-shadow(0 0 30px #FFEB3B) drop-shadow(0 0 50px #FFEB3B)",
             zIndex: 3,
             fontSize: {
               xs: 40,
-              md: 60,
+              md: 40,
+            },
+            animation: "float 3s ease-in-out infinite",
+            "@keyframes float": {
+              "0%, 100%": {
+                transform: "translateY(0px)",
+              },
+              "50%": {
+                transform: "translateY(-10px)",
+              },
             },
           }}
         >
-          <PiStarFourFill />
+          <IoMusicalNotes />
         </Box>
 
         {/* EYE */}
-        <img
-          src="/eye.svg"
-          alt="Eye"
-          style={{
-            position: "absolute",
-            bottom: "5%",
-            right: "10%",
-            width: "90px",
-            zIndex: 3,
-          }}
-        />
-
-        {/* RING */}
         <Box
           sx={{
             position: "absolute",
-            bottom: "0%",
-            right: "35%",
-            width: 80,
-            height: 80,
-            borderRadius: "50%",
-            border: "14px solid #FF5722",
-            zIndex: 2,
-
-            display: {
-              xs: "none",
-              md: "block",
+            bottom: "16%",
+            left: "70%",
+            color: "#e879f9",
+            filter:
+              "drop-shadow(0 0 5px #e879f9) drop-shadow(0 0 30px #e879f9) drop-shadow(0 0 50px #e879f9)",
+            zIndex: 3,
+            fontSize: {
+              xs: 40,
+              md: 40,
+            },
+            animation: "float 3s ease-in-out infinite",
+            "@keyframes float": {
+              "0%, 100%": {
+                transform: "translateY(0px)",
+              },
+              "50%": {
+                transform: "translateY(-10px)",
+              },
             },
           }}
-        />
+        >
+          <FaTicketAlt />
+        </Box>
+
+        <Box
+          sx={{
+            position: "absolute",
+            top: "25%",
+            left: "10%",
+            color: "#22d3ee",
+            filter:
+              "drop-shadow(0 0 5px #22d3ee) drop-shadow(0 0 30px #22d3ee) drop-shadow(0 0 50px #22d3ee)",
+            zIndex: 3,
+            fontSize: {
+              xs: 40,
+              md: 50,
+            },
+            animation: "float 3s ease-in-out infinite",
+            "@keyframes float": {
+              "0%, 100%": {
+                transform: "translateY(0px)",
+              },
+              "50%": {
+                transform: "translateY(-10px)",
+              },
+            },
+          }}
+        >
+          <MdEvent />
+        </Box>
 
           {/* ARCH 1 */}
           <Box
@@ -161,6 +192,8 @@ export default function HeroVisual() {
                 width: 110,
                 height: 80,
                 border: "20px solid #FF5722",
+                filter:
+                  "drop-shadow(0 0 5px #FF5722) drop-shadow(0 0 50px #FF5722) drop-shadow(0 0 70px #FF5722)",
                 borderBottom: 0,
                 borderRadius: "999px 999px 0 0",
               }}
@@ -185,6 +218,8 @@ export default function HeroVisual() {
                 width: "20px",
                 height: "30px",
                 border: "25px solid #F2A7C5",
+                filter:
+                  "drop-shadow(0 0 5px #F2A7C5) drop-shadow(0 0 50px #F2A7C5) drop-shadow(0 0 70px #F2A7C5)",
                 borderBottom: 0,
                 borderRadius: "999px 999px 0 0",
               }}

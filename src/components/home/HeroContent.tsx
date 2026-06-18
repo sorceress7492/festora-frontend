@@ -16,9 +16,8 @@ export default function HeroContent() {
           <Typography
             sx={{
               fontWeight: 900,
-              color: "#E0E0E0",
+              color: "#fffff",
               lineHeight: 1.05,
-
               fontSize: {
                 xs: "3rem",
                 sm: "4rem",
@@ -27,11 +26,11 @@ export default function HeroContent() {
               },
             }}
           >
-            Your Event,
+            Discover,
             <br />
-            Our Expertise,
+            Book,
             <br />
-            The Success
+            Celebrate.
           </Typography>
 
           <Typography
@@ -52,10 +51,6 @@ export default function HeroContent() {
             experiences with Festora.
           </Typography>
         </Box>
-
-        <HeroButtons />
-
-        <HeroFeatures />
       </Stack>
     </Box>
   );

@@ -4,11 +4,21 @@ import { Box, Container } from "@mui/material";
 import Header from "../layouts/Header";
 import HeroContent from "./HeroContent";
 import HeroVisual from "./HeroVisual";
+import NeatBackground from "../common/NeatBackground";
 
 export default function HeroSection() {
   return (
-    <div>
-      <section className="min-h-screen overflow-hidden bg-[#4B2BBE] text-white relative">
+    <section className="relative min-h-screen overflow-hidden text-white">
+      {/* Animated Background */}
+      <div className="absolute inset-0 z-0">
+        <NeatBackground />
+      </div>
+
+      {/* Optional overlay */}
+      <div className="absolute inset-0 bg-black/10 z-[1]" />
+
+      {/* Content */}
+      <div className="relative z-10">
         <Header />
 
         <Container
@@ -17,19 +27,16 @@ export default function HeroSection() {
             minHeight: "100vh",
             display: "flex",
             alignItems: "center",
-
             px: {
               xs: 3,
               sm: 4,
               md: 6,
               lg: 8,
             },
-
             pt: {
-              xs: 14,
-              md: 12,
+              xs: 20,
+              md: 18,
             },
-
             pb: 4,
           }}
         >
@@ -40,7 +47,6 @@ export default function HeroSection() {
               alignItems: "center",
               justifyContent: "space-between",
               gap: 4,
-
               flexDirection: {
                 xs: "column-reverse",
                 lg: "row",
@@ -48,11 +54,10 @@ export default function HeroSection() {
             }}
           >
             <HeroContent />
-
             <HeroVisual />
           </Box>
         </Container>
-      </section>
-    </div>
+      </div>
+    </section>
   );
 }

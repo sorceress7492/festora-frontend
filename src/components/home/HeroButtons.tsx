@@ -4,14 +4,16 @@ import { FaCirclePlay } from "react-icons/fa6";
 export default function HeroButtons() {
   return (
     <Stack
+      spacing={3}
       direction={{
         xs: "column",
         sm: "row",
       }}
-      spacing={3}
-      alignItems={{
-        xs: "flex-start" as const,
-        sm: "center" as const,
+      sx={{
+        alignItems: {
+          xs: "flex-start",
+          sm: "center",
+        },
       }}
     >
       <Button
