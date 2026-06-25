@@ -77,7 +77,7 @@ export default function ReviewSection() {
           md: 12,
         },
 
-        bgcolor: "#fafafa",
+        bgcolor: "#211949",
 
         overflowX: "hidden", // fix page scrollbar
       }}

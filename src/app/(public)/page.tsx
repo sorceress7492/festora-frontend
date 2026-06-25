@@ -8,7 +8,7 @@ import FeaturedVideoSection from "@/components/home/FeaturedVideoSection";
 import ReviewSection from "@/components/home/ReviewSection";
 import LatestMediaSection from "@/components/home/LatestMediaSection";
 
-import Footer from "@/components/common/Footer";
+import Footer from "@/components/layouts/Footer";
 
 export default function HomePage() {
   return (

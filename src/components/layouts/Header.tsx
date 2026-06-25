@@ -2,10 +2,12 @@
 
 import Link from "next/link";
 import { useState, useEffect } from "react";
-import { Container } from "@mui/material";
+import { Container, Button } from "@mui/material";
+import { useRouter } from "next/navigation";
 import { navLinks } from "../home/constants";
 
 export default function Header() {
+   const router = useRouter();
   const [menuOpen, setMenuOpen] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
 
@@ -88,21 +90,30 @@ export default function Header() {
 
             {/* Right Side */}
             <div className="flex items-center gap-4">
-              <button
-                className="
-                  hidden
-                  md:flex
-                  px-6
-                  py-3
-                  rounded-[999px]
-                  bg-[#CF75E7]
-                  hover:bg-[#7458D3]
-                  transition
-                  font-semibold
-                "
-              >
-                Get Started
-              </button>
+            <Button
+              onClick={() => router.push("/register")}
+              sx={{
+                display: {
+                  xs: "none",
+                  md: "flex",
+                },
+                px: 3,
+                py: 1.5,
+                borderRadius: "999px",
+                backgroundColor: "#CF75E7",
+                color: "#fff",
+                fontWeight: 600,
+                textTransform: "none",
+
+                "&:hover": {
+                  backgroundColor: "#7458D3",
+                },
+
+                transition: "all 0.3s ease",
+              }}
+            >
+              Get Started
+          </Button>
 
               {/* Mobile Menu Button */}
               <button

@@ -3,7 +3,6 @@
 import {
   Box,
   Container,
-  Typography,
 } from "@mui/material";
 
 import Carousel from "../common/Carousel";

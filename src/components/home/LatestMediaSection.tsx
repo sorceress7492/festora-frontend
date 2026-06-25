@@ -23,7 +23,7 @@ export default function LatestMediaSection() {
           md: 10,
         },
 
-        background: "#F7F7F7",
+        background: "#211949",
       }}
     >
       <Container
